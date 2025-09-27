@@ -1,7 +1,7 @@
 import { Pool } from 'pg';
 
 const {
-  POSTGRES_HOST = 'db',
+  POSTGRES_HOST = 'db1',
   POSTGRES_PORT = '5432',
   POSTGRES_DB = 'jiralite',
   POSTGRES_USER = 'postgres',
